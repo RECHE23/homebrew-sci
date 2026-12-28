@@ -1,8 +1,8 @@
 class RealRegex < Formula
   desc "Header-only linear-time, ReDoS-safe regex engine for C++20"
   homepage "https://github.com/RECHE23/real-regex"
-  url "https://github.com/RECHE23/real-regex/archive/refs/tags/v2026.11.0.tar.gz"
-  sha256 "c015196ecc8861abd6c5ac285806f6b1c6cc6ba3be3bef5f1835f9c3c51b008b"
+  url "https://github.com/RECHE23/real-regex/archive/refs/tags/v2026.12.0.tar.gz"
+  sha256 "6d9c57b1825f01c4515216baecd0f3a592771c52c6a7e0fbcecf1186e62dc494"
   license "MIT"
   head "https://github.com/RECHE23/real-regex.git", branch: "main"
 
